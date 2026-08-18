@@ -148,10 +148,9 @@ The dashboard includes:
 ---
 
 ## Author
+**Mohan Thatte**
 
-**Harish Chilla**
-
-B.Tech – Computer Science and Business Systems
+B.Tech – Computer Science and Engineering
 
 ---
 
